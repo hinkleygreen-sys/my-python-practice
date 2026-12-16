@@ -12,3 +12,4 @@ jobs:
         with:
           python-version: '3.x'
       - run: python hello.py
+      - run: python irr.py
